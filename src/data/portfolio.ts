@@ -290,6 +290,8 @@ export const experience = [
     title: 'Software Engineer',
     organization: 'Amartha',
     period: 'August 2021 – October 2026',
+    companyOverview:
+      'Amartha is an Indonesian fintech company that helps rural microentrepreneurs access affordable business financing. Its digital lending marketplace connects these entrepreneurs with lenders who can provide capital to grow their businesses.',
     highlights: [
       'Helped modernize internal management systems with Next.js and TypeScript, building dashboards with data visualizations, advanced tables, filters, and dynamic forms.',
       'Contributed reusable components, component APIs, and technical documentation to FunDS, an internal React design system.',
@@ -300,6 +302,8 @@ export const experience = [
     title: 'Frontend Web Developer',
     organization: 'TwisCode Pte. Ltd.',
     period: 'August 2020 – August 2021',
+    companyOverview:
+      'TwisCode is a software house that develops custom software for business clients. Its projects include customer-facing websites and web applications that help teams manage their daily operations.',
     highlights: [
       'Built web applications for multiple clients using React, Next.js, and Laravel.',
       'Contributed to backend development in Go before shifting to frontend work.',
@@ -309,6 +313,8 @@ export const experience = [
     title: 'Information Technology Staff',
     organization: 'Haryono Tours & Travel',
     period: 'April 2019 – July 2020',
+    companyOverview:
+      'Haryono Tours & Travel is a travel agency that helps customers plan and book trips. Its services include flight ticket reservations and organized tour packages, covering both individual bookings and trips with planned itineraries.',
     highlights: [
       'Helped migrate internal applications from legacy PHP to Laravel and Vue.js.',
       'Developed and maintained web features that supported internal operations.',
