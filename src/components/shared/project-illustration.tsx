@@ -1,6 +1,5 @@
 import {
   BadgeCheck,
-  Barcode,
   CalendarClock,
   CalendarDays,
   ClipboardList,
@@ -19,7 +18,6 @@ import {
   MoonStar,
   Package,
   PanelsTopLeft,
-  ReceiptText,
   Shirt,
   Smartphone,
   Store,
@@ -135,11 +133,6 @@ const illustrations: Record<string, { icon: LucideIcon; color: string; content: 
     icon: BadgeCheck,
     color: '#d2b3ec',
     content: <ArtworkFlow from={Store} to={BadgeCheck} />,
-  },
-  'my-kasir': {
-    icon: ReceiptText,
-    color: 'var(--accent-fill)',
-    content: <ArtworkFlow from={Barcode} to={ReceiptText} />,
   },
 };
 

@@ -81,7 +81,12 @@ export type FeaturedProject = {
   highlights?: readonly string[];
   thumbnail?: { src: string; alt: string; width: number; height: number };
   repository?: string;
-  liveApp?: { url: string; label: string; opensInNewTab?: boolean };
+  liveApp?: {
+    url: string;
+    label: string;
+    opensInNewTab?: boolean;
+    demoLogin?: { email: string; password: string };
+  };
 };
 
 export type ProjectSummary = Pick<
@@ -90,6 +95,59 @@ export type ProjectSummary = Pick<
 >;
 
 export const projects: readonly FeaturedProject[] = [
+  {
+    id: 'my-kasir',
+    title: 'My Kasir — Point of Sale System',
+    category: 'Personal',
+    description:
+      'A web-based point-of-sale application designed to simplify product management, cashier operations, and sales transactions. The system includes product management, authentication, barcode scanning, transaction processing, stock updates, and invoice generation.',
+    overview: 'My Kasir brings product management, barcode scanning, sales transactions, and invoice generation into one application.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Ant Design', 'PostgreSQL', 'Drizzle ORM'],
+    highlights: [
+      'Designed the application architecture and integrated the database.',
+      'Built product management and authentication.',
+      'Implemented transaction processing, barcode scanning, and invoice generation.',
+    ],
+    thumbnail: {
+      src: '/images/my-kasir-cashier-cart.jpg',
+      alt: 'Full-screen My Kasir dashboard showing the product catalog and a four-item cart totaling Rp 16,500',
+      width: 1280,
+      height: 720,
+    },
+    repository: 'https://github.com/khoiruttamimi/my-kasir',
+    liveApp: {
+      url: 'https://my-kasir-lemon.vercel.app/dashboard/cashier',
+      label: 'Live Demo',
+      opensInNewTab: true,
+      demoLogin: { email: 'azura@mykasir.com', password: 'MyKasir@123' },
+    },
+  },
+  {
+    id: 'hydra',
+    title: 'HYDRA — Product Landing Page',
+    category: 'Frontend Showcase',
+    description:
+      'A responsive product landing page for a conceptual reusable water bottle brand, with clean visuals and interactive mobile navigation. Built with vanilla TypeScript and Tailwind CSS v4, without a frontend framework.',
+    technologies: ['TypeScript', 'Tailwind CSS', 'Vite', 'HTML'],
+    highlights: [
+      'Responsive layouts for mobile, tablet, and desktop.',
+      'Interactive mobile menu, sticky header, and active navigation highlighting.',
+      'Framework-free frontend built with HTML and vanilla TypeScript.',
+      'Styled with Tailwind CSS v4.',
+    ],
+    thumbnail: {
+      src: '/images/hydra-landing-page.webp',
+      alt: 'HYDRA landing page with a large water bottle photo beside the headline “Hydration Made Beautiful”',
+      width: 1200,
+      height: 675,
+    },
+    repository: 'https://github.com/khoiruttamimi/hydra-landing-page',
+    liveApp: {
+      url: 'https://hydra-landing-page-gamma.vercel.app',
+      label: 'Live Demo',
+      opensInNewTab: true,
+    },
+  },
   {
     id: 'mis',
     title: 'Management Information System (MIS)',
@@ -224,48 +282,6 @@ export const projects: readonly FeaturedProject[] = [
       'A certification marketplace platform consisting of a customer-facing website and an administration dashboard. The platform supports access to certification services while providing administrative interfaces for managing marketplace operations.',
     technologies: ['React', 'Tailwind CSS', 'CoreUI'],
     highlights: ['Developed the frontend for the marketplace website and administration dashboard.'],
-  },
-  {
-    id: 'my-kasir',
-    title: 'My Kasir — Point of Sale System',
-    category: 'Personal',
-    description:
-      'A web-based point-of-sale application designed to simplify product management, cashier operations, and sales transactions. The system includes product management, authentication, barcode scanning, transaction processing, stock updates, and invoice generation.',
-    overview: 'My Kasir brings product management, barcode scanning, sales transactions, and invoice generation into one application.',
-    technologies: ['Next.js', 'React', 'TypeScript', 'Ant Design', 'PostgreSQL', 'Drizzle ORM'],
-    highlights: [
-      'Designed the application architecture and integrated the database.',
-      'Built product management and authentication.',
-      'Implemented transaction processing, barcode scanning, and invoice generation.',
-    ],
-    repository: 'https://github.com/khoiruttamimi/my-kasir',
-    liveApp: { url: 'https://my-kasir-lemon.vercel.app', label: 'Live app (sign-in required)' },
-  },
-  {
-    id: 'hydra',
-    title: 'HYDRA — Product Landing Page',
-    category: 'Frontend Showcase',
-    description:
-      'A responsive product landing page for a conceptual reusable water bottle brand, with clean visuals and interactive mobile navigation. Built with vanilla TypeScript and Tailwind CSS v4, without a frontend framework.',
-    technologies: ['TypeScript', 'Tailwind CSS', 'Vite', 'HTML'],
-    highlights: [
-      'Responsive layouts for mobile, tablet, and desktop.',
-      'Interactive mobile menu, sticky header, and active navigation highlighting.',
-      'Framework-free frontend built with HTML and vanilla TypeScript.',
-      'Styled with Tailwind CSS v4.',
-    ],
-    thumbnail: {
-      src: '/images/hydra-landing-page.webp',
-      alt: 'HYDRA landing page with a large water bottle photo beside the headline “Hydration Made Beautiful”',
-      width: 1200,
-      height: 675,
-    },
-    repository: 'https://github.com/khoiruttamimi/hydra-landing-page',
-    liveApp: {
-      url: 'https://hydra-landing-page-gamma.vercel.app',
-      label: 'Live Demo',
-      opensInNewTab: true,
-    },
   },
 ];
 

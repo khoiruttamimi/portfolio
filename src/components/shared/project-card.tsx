@@ -6,6 +6,7 @@ import type { ProjectSummary } from '@/data/portfolio';
 export function ProjectCard({ project }: { project: ProjectSummary }) {
   const { id, title, category, role, description, technologies, thumbnail, repository, liveApp } = project;
   const titleId = `project-${id}`;
+  const demoLogin = liveApp?.demoLogin;
 
   return (
     <article className="project-card featured-project-card" aria-labelledby={titleId} tabIndex={-1}>
@@ -51,6 +52,17 @@ export function ProjectCard({ project }: { project: ProjectSummary }) {
                 <span className="sr-only"> for {title}{liveApp.opensInNewTab && ' (opens in a new tab)'}</span>
               </a>
             )}
+          </div>
+        )}
+        {demoLogin && (
+          <div className="mt-3 rounded-lg border border-[var(--border)] p-3 text-sm">
+            <p className="font-semibold">Demo login</p>
+            <dl className="mt-1 grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1">
+              <dt className="text-muted">Email</dt>
+              <dd className="break-all font-mono">{demoLogin.email}</dd>
+              <dt className="text-muted">Password</dt>
+              <dd className="break-all font-mono">{demoLogin.password}</dd>
+            </dl>
           </div>
         )}
       </div>
