@@ -101,7 +101,8 @@ export const projects: readonly FeaturedProject[] = [
     category: 'Personal',
     description:
       'A web-based point-of-sale application designed to simplify product management, cashier operations, and sales transactions. The system includes product management, authentication, barcode scanning, transaction processing, stock updates, and invoice generation.',
-    overview: 'My Kasir brings product management, barcode scanning, sales transactions, and invoice generation into one application.',
+    overview:
+      'My Kasir brings product management, barcode scanning, sales transactions, and invoice generation into one application.',
     technologies: ['Next.js', 'React', 'TypeScript', 'Ant Design', 'PostgreSQL', 'Drizzle ORM'],
     highlights: [
       'Designed the application architecture and integrated the database.',
@@ -116,7 +117,7 @@ export const projects: readonly FeaturedProject[] = [
     },
     repository: 'https://github.com/khoiruttamimi/my-kasir',
     liveApp: {
-      url: 'https://my-kasir-lemon.vercel.app/dashboard/cashier',
+      url: 'https://my-kasir-tamim-dev.vercel.app/dashboard/cashier',
       label: 'Live Demo',
       opensInNewTab: true,
       demoLogin: { email: 'azura@mykasir.com', password: 'MyKasir@123' },
@@ -143,7 +144,7 @@ export const projects: readonly FeaturedProject[] = [
     },
     repository: 'https://github.com/khoiruttamimi/hydra-landing-page',
     liveApp: {
-      url: 'https://hydra-landing-page-gamma.vercel.app',
+      url: 'https://hydra-tamim-dev.vercel.app',
       label: 'Live Demo',
       opensInNewTab: true,
     },
@@ -154,7 +155,8 @@ export const projects: readonly FeaturedProject[] = [
     category: 'Amartha',
     description:
       'An enterprise management platform designed to support internal business operations, data management, and reporting. The system provides complex data tables, advanced filtering, forms, and dashboards to help teams manage operational workflows efficiently.',
-    overview: 'The platform supports complex operational workflows through forms, data tables, filtering, and analytics and reporting dashboards.',
+    overview:
+      'The platform supports complex operational workflows through forms, data tables, filtering, and analytics and reporting dashboards.',
     technologies: ['Next.js', 'React', 'TypeScript', 'Ant Design'],
     highlights: [
       'Modernized the legacy frontend and improved its maintainability.',
@@ -182,7 +184,8 @@ export const projects: readonly FeaturedProject[] = [
     category: 'Amartha',
     description:
       'Mobile-optimized web applications designed to run within native mobile apps through WebView integration. These applications provide responsive interfaces and connected experiences between mobile applications and web-based services.',
-    overview: 'The Next.js applications use WebView integration to deliver consistent UI behavior across mobile web experiences.',
+    overview:
+      'The Next.js applications use WebView integration to deliver consistent UI behavior across mobile web experiences.',
     technologies: ['Next.js'],
     highlights: [
       'Built responsive mobile interfaces and reusable frontend components.',
@@ -252,7 +255,8 @@ export const projects: readonly FeaturedProject[] = [
     category: 'Freelance',
     description:
       'An administration dashboard developed to support Arah Muslim, an Islamic lifestyle mobile application offering services such as prayer schedules, zakat, and other Muslim-focused features. The dashboard provides interfaces for managing application-related information and operational activities.',
-    overview: 'The dashboard supports Arah Muslim, whose mobile app offers prayer schedules, zakat, and other services for Muslims.',
+    overview:
+      'The dashboard supports Arah Muslim, whose mobile app offers prayer schedules, zakat, and other services for Muslims.',
     technologies: ['React', 'CoreUI'],
     highlights: ['Developed the dashboard frontend and administration interfaces.'],
   },
@@ -325,10 +329,7 @@ export const experience = [
 type Technology = {
   name: string;
   primary?: boolean;
-} & (
-  | { logo: string; mark?: never }
-  | { logo?: never; mark: string }
-);
+} & ({ logo: string; mark?: never } | { logo?: never; mark: string });
 
 type TechnologyCategory = {
   id: string;
@@ -353,11 +354,7 @@ export const techStack: readonly TechnologyCategory[] = [
   {
     id: 'backend',
     title: 'Backend Technologies',
-    items: [
-      nextJs,
-      { name: 'Go', logo: 'go' },
-      { name: 'Laravel', logo: 'laravel' },
-    ],
+    items: [nextJs, { name: 'Go', logo: 'go' }, { name: 'Laravel', logo: 'laravel' }],
   },
   {
     id: 'styling',
