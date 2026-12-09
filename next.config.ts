@@ -1,4 +1,6 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
+
+const trafficSources = ['linkedin', 'cv', 'glints', 'jobstreet', 'github', 'whatsapp', 'indeed'];
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -8,11 +10,18 @@ const nextConfig: NextConfig = {
   turbopack: {
     rules: {
       // Keep global styles on Turbopack's native CSS path for live edits.
-      "tailwind.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
+      'tailwind.css': {
+        loaders: ['@tailwindcss/turbopack'],
+        as: '*.css',
       },
     },
+  },
+  async redirects() {
+    return trafficSources.map(source => ({
+      source: `/${source}`,
+      destination: `/?utm_source=${source}`,
+      permanent: false,
+    }));
   },
 };
 
